@@ -11,7 +11,6 @@ export function FlightSearchForm() {
   const [adults, setAdults] = useState(1);
   const [children, setChildren] = useState(0);
   const [infants, setInfants] = useState(0);
-  const [pets, setPets] = useState(0);
   const [travelClass, setTravelClass] = useState("economy");
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -24,7 +23,6 @@ export function FlightSearchForm() {
       adults: String(adults),
       children: String(children),
       infants: String(infants),
-      pets: String(pets),
       class: travelClass,
       tripType,
     });
@@ -115,7 +113,7 @@ export function FlightSearchForm() {
         )}
       </div>
 
-      <div className="mt-4 grid gap-4 sm:grid-cols-3">
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <div className="rounded-xl border border-mint/50 bg-cream p-3">
           <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-sage">
             {t("passengers")}
@@ -125,13 +123,6 @@ export function FlightSearchForm() {
             <CounterRow label={t("children")} value={children} onChange={setChildren} />
             <CounterRow label={t("infants")} value={infants} onChange={setInfants} />
           </div>
-        </div>
-        <div className="rounded-xl border border-sand/60 bg-sand/10 p-3">
-          <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-coral">
-            {t("pets")}
-          </p>
-          <CounterRow label="🐾 Pets" value={pets} onChange={setPets} />
-          <p className="mt-2 text-xs text-sage">{t("petNote")}</p>
         </div>
         <label className="block">
           <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-sage">
@@ -149,6 +140,8 @@ export function FlightSearchForm() {
           </select>
         </label>
       </div>
+
+      <p className="mt-3 text-xs text-sage">{t("priceNote")}</p>
 
       <button
         type="submit"

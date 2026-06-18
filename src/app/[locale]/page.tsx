@@ -28,9 +28,9 @@ export default async function HomePage({ params }: Props) {
 async function BlogPreview({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "blog" });
   const posts = [
-    { title: "Flying with Small Dogs", tag: "DOGS", date: "Jun 10, 2025" },
-    { title: "Cat Carrier Size Guide", tag: "CATS", date: "Jun 5, 2025" },
-    { title: "International Pet Travel", tag: "GUIDE", date: "May 28, 2025" },
+    { title: "Flying with Carry-On Only", tag: "TIPS", date: "Jun 10, 2025" },
+    { title: "Best Time to Book Flights", tag: "DEALS", date: "Jun 5, 2025" },
+    { title: "International Travel Checklist", tag: "GUIDE", date: "May 28, 2025" },
   ];
 
   return (

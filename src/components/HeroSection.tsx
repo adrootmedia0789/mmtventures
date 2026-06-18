@@ -18,7 +18,7 @@ export function HeroSection() {
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full bg-mint/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-mint">
-              🐾 {t("badge")}
+              ✈️ {t("badge")}
             </span>
             <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-5xl">
               {t("title")}{" "}

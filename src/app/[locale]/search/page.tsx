@@ -22,7 +22,6 @@ export default async function SearchPage({ params, searchParams }: Props) {
     adults: Number(sp.adults) || 1,
     children: Number(sp.children) || 0,
     infants: Number(sp.infants) || 0,
-    pets: Number(sp.pets) || 0,
     travelClass: sp.class || "economy",
     tripType: sp.tripType === "oneway" ? "oneway" : "roundtrip",
   });
@@ -33,7 +32,6 @@ export default async function SearchPage({ params, searchParams }: Props) {
         <h1 className="text-3xl font-bold text-forest">{t("title")}</h1>
         <p className="mt-2 text-sage">
           {sp.from} → {sp.to} · {sp.departure}
-          {sp.pets && Number(sp.pets) > 0 ? ` · 🐾 ${sp.pets} pets` : ""}
         </p>
         <div className="mt-8">
           <FlightResults

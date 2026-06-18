@@ -12,7 +12,6 @@ export async function GET(request: NextRequest) {
     adults: Number(sp.get("adults")) || 1,
     children: Number(sp.get("children")) || 0,
     infants: Number(sp.get("infants")) || 0,
-    pets: Number(sp.get("pets")) || 0,
     travelClass: sp.get("class") || "economy",
     tripType: sp.get("tripType") === "oneway" ? "oneway" : "roundtrip",
   });

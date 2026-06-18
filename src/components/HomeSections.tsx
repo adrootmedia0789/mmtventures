@@ -88,7 +88,6 @@ export function FeaturedDeals() {
                   {deal.from} {deal.time} · {deal.duration}
                 </p>
                 <p className="mt-2 text-xs font-medium text-coral">
-                  🐾 Pet-friendly ·{" "}
                   {deal.stops === 0
                     ? t("direct")
                     : deal.stops === 1
@@ -146,7 +145,7 @@ export function PromoBanner() {
 export function WhyChooseUs() {
   const t = useTranslations("why");
   const items = ["offers", "support", "custom", "vip"] as const;
-  const icons = ["🎉", "📞", "✈️", "🐾"];
+  const icons = ["🎉", "📞", "✈️", "💰"];
 
   return (
     <section className="py-16">

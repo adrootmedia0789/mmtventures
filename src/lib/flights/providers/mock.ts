@@ -1,12 +1,12 @@
 import type { FlightOffer, FlightSearchParams } from "../types";
 
 const AIRLINES = [
-  { name: "United Airlines", code: "UA", petFriendly: true },
-  { name: "Delta Air Lines", code: "DL", petFriendly: true },
-  { name: "American Airlines", code: "AA", petFriendly: true },
-  { name: "Southwest Airlines", code: "WN", petFriendly: true },
-  { name: "JetBlue", code: "B6", petFriendly: true },
-  { name: "Alaska Airlines", code: "AS", petFriendly: true },
+  { name: "United Airlines", code: "UA" },
+  { name: "Delta Air Lines", code: "DL" },
+  { name: "American Airlines", code: "AA" },
+  { name: "Southwest Airlines", code: "WN" },
+  { name: "JetBlue", code: "B6" },
+  { name: "Alaska Airlines", code: "AS" },
 ];
 
 function hashRoute(origin: string, dest: string): number {
@@ -26,7 +26,7 @@ export function searchMockFlights(params: FlightSearchParams): FlightOffer[] {
   return AIRLINES.slice(0, 4 + (seed % 3)).map((airline, i) => {
     const stops = i % 3 === 0 ? 0 : i % 3 === 1 ? 1 : 2;
     const durationMin = 120 + (seed % 180) + stops * 75 + i * 20;
-    const price = Math.round(basePrice + i * 45 + stops * 30 - (airline.petFriendly ? 15 : 0));
+    const price = Math.round(basePrice + i * 45 + stops * 30);
     const depHour = 6 + ((seed + i * 3) % 14);
     const depMin = (seed + i * 11) % 60;
 
@@ -44,7 +44,6 @@ export function searchMockFlights(params: FlightSearchParams): FlightOffer[] {
       stops,
       price,
       currency: "USD",
-      petFriendly: airline.petFriendly,
       discount: i === 0 ? 25 : i === 1 ? 20 : 15,
     };
   });

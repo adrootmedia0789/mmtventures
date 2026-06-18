@@ -56,6 +56,5 @@ export async function searchTravelpayoutsFlights(
     stops: p.number_of_changes,
     price: p.value,
     currency: "USD",
-    petFriendly: true,
   }));
 }

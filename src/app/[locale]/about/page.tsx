@@ -27,7 +27,7 @@ export default async function AboutPage({ params }: Props) {
         <div className="mt-8 rounded-2xl border border-mint/30 bg-white p-6">
           <h2 className="text-xl font-bold text-forest">{t("values")}</h2>
           <ul className="mt-4 space-y-2 text-sage">
-            <li>🐾 {t("v1")}</li>
+            <li>✓ {t("v1")}</li>
             <li>✓ {t("v2")}</li>
             <li>✓ {t("v3")}</li>
           </ul>

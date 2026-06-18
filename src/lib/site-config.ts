@@ -12,7 +12,8 @@ export const siteConfig = {
     zip: "85296",
     country: "USA",
   },
-  promoCode: "PETFLY25",
+  promoCode: "FLY25",
+  url: "https://mmtventure.com",
   social: {
     facebook: "#",
     instagram: "#",

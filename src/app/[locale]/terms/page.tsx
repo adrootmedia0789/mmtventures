@@ -18,7 +18,7 @@ export default async function TermsPage({ params }: Props) {
           acts as a travel booking agent and is not an airline operator.
         </p>
         <p>
-          All bookings are subject to airline terms, pet policies, and fare rules.
+          All bookings are subject to airline terms and fare rules.
           Prices displayed are estimates until confirmed by phone with our agents.
         </p>
       </div>

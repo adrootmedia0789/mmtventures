@@ -6,7 +6,6 @@ export interface FlightSearchParams {
   adults: number;
   children?: number;
   infants?: number;
-  pets?: number;
   travelClass?: string;
   tripType: "roundtrip" | "oneway";
 }
@@ -25,7 +24,6 @@ export interface FlightOffer {
   stops: number;
   price: number;
   currency: string;
-  petFriendly: boolean;
   discount?: number;
 }
 

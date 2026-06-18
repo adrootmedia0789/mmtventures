@@ -37,6 +37,7 @@ export function FlightResults({ offers, provider, isLive }: FlightResultsProps) 
       <p className="text-sm text-sage">
         {t("source", { provider })} · {t("subtitle", { count: offers.length })}
       </p>
+      <p className="text-xs text-sage">{t("priceDisclaimer")}</p>
       {offers.map((offer) => (
         <article
           key={offer.id}
@@ -45,11 +46,6 @@ export function FlightResults({ offers, provider, isLive }: FlightResultsProps) 
           <div className="flex-1">
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-bold text-forest">{offer.airline}</span>
-              {offer.petFriendly && (
-                <span className="rounded-full bg-mint/30 px-2 py-0.5 text-xs font-semibold text-forest">
-                  🐾 {t("petFriendly")}
-                </span>
-              )}
               {offer.discount && (
                 <span className="rounded-full bg-coral/20 px-2 py-0.5 text-xs font-bold text-coral-dark">
                   {offer.discount}% OFF

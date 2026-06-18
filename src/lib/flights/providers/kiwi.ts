@@ -74,7 +74,6 @@ export async function searchKiwiFlights(
       stops: Math.max(0, f.route.length - 1),
       price: f.price,
       currency: "USD",
-      petFriendly: true,
     };
   });
 }

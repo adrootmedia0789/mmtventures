@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "MMT Ventures | Pet-Friendly Flight Booking",
-    "description": "Travel with your pets confidently. Search flights, compare pet-friendly options, and book by phone with MMT Ventures."
+    "title": "MMT Ventures | Cheap Flights & Phone Booking",
+    "description": "Search and compare flights with MMT Ventures. Get exclusive deals on domestic and international travel. Book by phone with our 24/7 travel specialists."
   },
   "nav": {
     "home": "Home",
@@ -12,11 +12,11 @@
     "callNow": "Call to Book"
   },
   "hero": {
-    "badge": "Pet Travel Specialists",
-    "title": "Fly with your best friend",
-    "titleHighlight": "stress-free",
-    "subtitle": "Discover pet-friendly flights and exclusive deals. Our team helps you plan safe, comfortable travel for you and your companions.",
-    "limited": "Limited seats — call to secure pet cabin space"
+    "badge": "Trusted Travel Agency",
+    "title": "Discover your next",
+    "titleHighlight": "destination",
+    "subtitle": "Search flights, compare fares, and save on your next trip. Our licensed travel specialists are available 24/7 to help you book with confidence.",
+    "limited": "Limited fares available — call now to lock in today's price"
   },
   "search": {
     "roundTrip": "Round Trip",
@@ -29,19 +29,18 @@
     "adults": "Adults (12+)",
     "children": "Children (2–11)",
     "infants": "Infants (under 2)",
-    "pets": "Pets",
     "class": "Class",
     "economy": "Economy",
     "premium": "Premium Economy",
     "business": "Business",
     "first": "First Class",
     "searchBtn": "Search Flights",
-    "petNote": "Pet travel policies vary by airline — we'll help you find the best fit."
+    "priceNote": "Prices shown are estimates. Final fare confirmed when you call to book."
   },
   "deals": {
     "badge": "Special Offers",
-    "title": "Featured Pet-Friendly Routes",
-    "subtitle": "Hand-picked routes with airlines known for accommodating pets",
+    "title": "Featured Flight Deals",
+    "subtitle": "Popular routes with exclusive savings for MMT Ventures customers",
     "off": "OFF",
     "direct": "Direct",
     "stop": "{count} stop",
@@ -49,31 +48,31 @@
   },
   "why": {
     "badge": "Why Choose Us",
-    "title": "Travel with care and confidence",
+    "title": "Travel with confidence",
     "offers": {
-      "title": "Pet-Smart Deals",
-      "desc": "Exclusive discounts up to 25% on select pet-friendly routes"
+      "title": "Exclusive Deals",
+      "desc": "Save up to 25% on select routes when you book by phone"
     },
     "support": {
       "title": "24/7 Support",
-      "desc": "Real humans ready to help with pet policies, crates, and bookings"
+      "desc": "Live agents ready to help with bookings, changes, and questions"
     },
     "custom": {
-      "title": "Personalized Plans",
-      "desc": "We match routes and airlines to your pet's size and needs"
+      "title": "Personalized Service",
+      "desc": "We find the best routes and fares based on your travel needs"
     },
     "vip": {
-      "title": "VIP Pet Care",
-      "desc": "Priority assistance for cabin pets, service animals, and cargo travel"
+      "title": "Best Price Guarantee",
+      "desc": "We compare multiple sources to find competitive fares for you"
     }
   },
   "promo": {
     "badge": "Limited Time",
-    "title": "25% Off Pet-Friendly Flights",
-    "subtitle": "+ Free pet travel consultation",
+    "title": "25% Off Select Flights",
+    "subtitle": "+ Free booking assistance",
     "features": [
       "Instant booking confirmation by phone",
-      "24/7 pet travel support",
+      "24/7 customer support",
       "No hidden fees",
       "Flexible change assistance"
     ],
@@ -83,16 +82,16 @@
   },
   "about": {
     "badge": "Our Story",
-    "title": "We make pet travel simple",
-    "p1": "At MMT Ventures, we believe your pets are family — and family should travel together. We specialize in finding pet-friendly flights and guiding you through airline policies so every journey is safe and stress-free.",
-    "p2": "Whether you're relocating, visiting family, or planning an adventure, our dedicated team combines travel expertise with a genuine love for animals. From cabin carriers to cargo crates, we help you navigate the details.",
+    "title": "We make travel booking simple",
+    "p1": "At MMT Ventures, we help travelers find affordable flights and book with ease. Whether you're planning a vacation, visiting family, or traveling for business, our team is here every step of the way.",
+    "p2": "We combine modern search technology with personal phone support so you get the best of both worlds — fast results and real human assistance when you need it.",
     "learnMore": "Learn more",
     "contactUs": "Contact us"
   },
   "blog": {
     "badge": "Travel Guides",
-    "title": "Pet travel inspiration",
-    "subtitle": "Expert tips for flying with dogs, cats, and more",
+    "title": "Travel inspiration & tips",
+    "subtitle": "Expert advice for smarter, stress-free travel",
     "readMore": "Read guide",
     "viewAll": "View all guides"
   },
@@ -100,44 +99,44 @@
     "title": "Flight Results",
     "subtitle": "Found {count} options for your trip",
     "noResults": "No flights found for this route. Call us — we can search additional options.",
-    "loading": "Searching pet-friendly flights...",
+    "loading": "Searching flights...",
     "perPerson": "per person",
     "bookPhone": "Book by Phone",
-    "petFriendly": "Pet-friendly",
     "duration": "Duration",
     "airline": "Airline",
     "depart": "Depart",
     "arrive": "Arrive",
     "stops": "Stops",
     "source": "Powered by {provider}",
-    "mockNotice": "Demo results — add a free API key for live prices (see README)."
+    "mockNotice": "Sample results for demonstration. Add a flight API key for live pricing (see README).",
+    "priceDisclaimer": "Prices are estimates and may change. Call to confirm final fare before booking."
   },
   "contact": {
     "title": "Contact Us",
-    "subtitle": "Ready to book? Our pet travel specialists are here to help.",
+    "subtitle": "Ready to book? Our travel specialists are here to help.",
     "phone": "Phone",
     "email": "Email",
     "address": "Address",
     "hours": "Hours",
-    "hoursValue": "24/7 — We're always here for travelers and their pets",
+    "hoursValue": "24/7 — We're always here for travelers",
     "formTitle": "Send a message",
     "name": "Your name",
     "emailField": "Your email",
-    "message": "Tell us about your trip (route, dates, pet type & size)",
+    "message": "Tell us about your trip (route, dates, number of passengers)",
     "send": "Send message",
     "sent": "Thank you! We'll contact you shortly."
   },
   "aboutPage": {
     "title": "About MMT Ventures",
     "mission": "Our Mission",
-    "missionText": "MMT VENTURES, LLC is a pet-focused travel agency helping families fly together. We partner with airlines and travel providers to deliver safe, affordable, pet-friendly journeys.",
+    "missionText": "MMT VENTURES, LLC is a licensed travel agency based in Gilbert, Arizona. We help customers search, compare, and book flights at competitive prices with transparent, phone-based booking support.",
     "values": "Our Values",
-    "v1": "Pet safety first — always",
-    "v2": "Transparent pricing with no surprises",
-    "v3": "Personal service from real travel experts"
+    "v1": "Customer satisfaction first",
+    "v2": "Transparent pricing with no hidden fees",
+    "v3": "Personal service from experienced travel agents"
   },
   "footer": {
-    "tagline": "Pet-friendly flight booking made simple. Search online, book by phone with confidence.",
+    "tagline": "Affordable flight booking made simple. Search online, book by phone with confidence.",
     "explore": "Explore",
     "support": "Support",
     "privacy": "Privacy Policy",
@@ -145,15 +144,30 @@
     "refund": "Refund Policy",
     "cancellation": "Cancellation Policy",
     "disclaimer": "Disclaimer",
+    "cookies": "Cookie Policy",
     "copyright": "© {year} {name}. All rights reserved.",
-    "disclaimerText": "Flight prices and pet policies are subject to airline terms. MMT Ventures provides booking assistance and does not operate flights directly."
+    "disclaimerText": "MMT VENTURES, LLC is a travel booking agency. We do not operate flights. Prices and availability are subject to airline terms and may change without notice. Advertised savings apply to select routes and require phone booking."
   },
   "legal": {
     "privacyTitle": "Privacy Policy",
     "termsTitle": "Terms & Conditions",
     "refundTitle": "Refund Policy",
     "cancellationTitle": "Cancellation Policy",
-    "disclaimerTitle": "Disclaimer"
+    "disclaimerTitle": "Disclaimer",
+    "cookiesTitle": "Cookie Policy"
+  },
+  "cookies": {
+    "message": "We use cookies and similar technologies to improve your experience, analyze traffic, and support our advertising. By continuing, you agree to our",
+    "privacyLink": "Privacy Policy",
+    "cookieLink": "Cookie Policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "trust": {
+    "licensed": "Licensed US Travel Agency",
+    "support": "24/7 Phone Support",
+    "secure": "Secure Booking",
+    "transparent": "Transparent Pricing"
   },
   "floatingCall": "Call to Book"
 }

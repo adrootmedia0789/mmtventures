@@ -4,10 +4,10 @@ import { getTranslations } from "next-intl/server";
 type Props = { params: Promise<{ locale: string }> };
 
 const POSTS = [
-  { title: "Flying with Small Dogs: Complete Guide", tag: "DOGS", date: "Jun 10, 2025" },
-  { title: "Cat Carrier Size Guide by Airline", tag: "CATS", date: "Jun 5, 2025" },
-  { title: "International Pet Travel Requirements", tag: "GUIDE", date: "May 28, 2025" },
-  { title: "Service Animal vs ESA: What to Know", tag: "POLICY", date: "May 15, 2025" },
+  { title: "Flying with Carry-On Only: A Complete Guide", tag: "TIPS", date: "Jun 10, 2025" },
+  { title: "Best Time to Book Flights and Save", tag: "DEALS", date: "Jun 5, 2025" },
+  { title: "International Travel Checklist", tag: "GUIDE", date: "May 28, 2025" },
+  { title: "How to Avoid Hidden Airline Fees", tag: "TIPS", date: "May 15, 2025" },
 ];
 
 export default async function BlogPage({ params }: Props) {

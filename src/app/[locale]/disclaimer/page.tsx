@@ -15,7 +15,7 @@ export default async function DisclaimerPage({ params }: Props) {
         <h1 className="text-3xl font-bold text-forest">{t("disclaimerTitle")}</h1>
         <p>
           Information on {siteConfig.domain} is for planning purposes only. Prices,
-          availability, and pet policies may change without notice per airline rules.
+          availability may change without notice per airline rules.
         </p>
         <p>
           {siteConfig.legalName} is not liable for losses arising from reliance on

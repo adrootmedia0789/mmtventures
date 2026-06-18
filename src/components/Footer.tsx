@@ -33,6 +33,7 @@ export function Footer() {
             <li><Link href="/refund" className="hover:text-cream">{t("refund")}</Link></li>
             <li><Link href="/cancellation" className="hover:text-cream">{t("cancellation")}</Link></li>
             <li><Link href="/disclaimer" className="hover:text-cream">{t("disclaimer")}</Link></li>
+            <li><Link href="/cookies" className="hover:text-cream">{t("cookies")}</Link></li>
           </ul>
         </div>
 
