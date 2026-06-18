@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "MMT Ventures | Reservas de Vuelos Pet-Friendly",
+    "description": "Viaja con tus mascotas con confianza. Busca vuelos, compara opciones pet-friendly y reserva por teléfono con MMT Ventures."
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "search": "Buscar Vuelos",
+    "callNow": "Llamar para Reservar"
+  },
+  "hero": {
+    "badge": "Especialistas en Viajes con Mascotas",
+    "title": "Vuela con tu mejor amigo",
+    "titleHighlight": "sin estrés",
+    "subtitle": "Descubre vuelos pet-friendly y ofertas exclusivas. Nuestro equipo te ayuda a planificar viajes seguros y cómodos para ti y tus compañeros.",
+    "limited": "Plazas limitadas — llama para asegurar espacio en cabina"
+  },
+  "search": {
+    "roundTrip": "Ida y Vuelta",
+    "oneWay": "Solo Ida",
+    "from": "Desde",
+    "to": "Hacia",
+    "departure": "Salida",
+    "return": "Regreso",
+    "passengers": "Pasajeros",
+    "adults": "Adultos (12+)",
+    "children": "Niños (2–11)",
+    "infants": "Infantes (menores de 2)",
+    "pets": "Mascotas",
+    "class": "Clase",
+    "economy": "Económica",
+    "premium": "Premium",
+    "business": "Business",
+    "first": "Primera Clase",
+    "searchBtn": "Buscar Vuelos",
+    "petNote": "Las políticas de mascotas varían por aerolínea — te ayudamos a encontrar la mejor opción."
+  },
+  "deals": {
+    "badge": "Ofertas Especiales",
+    "title": "Rutas Destacadas Pet-Friendly",
+    "subtitle": "Rutas seleccionadas con aerolíneas que acomodan mascotas",
+    "off": "DTO",
+    "direct": "Directo",
+    "stop": "{count} escala",
+    "stops": "{count} escalas"
+  },
+  "why": {
+    "badge": "Por Qué Elegirnos",
+    "title": "Viaja con cuidado y confianza",
+    "offers": {
+      "title": "Ofertas Pet-Smart",
+      "desc": "Descuentos exclusivos hasta 25% en rutas pet-friendly seleccionadas"
+    },
+    "support": {
+      "title": "Soporte 24/7",
+      "desc": "Personas reales listas para ayudarte con políticas, transportines y reservas"
+    },
+    "custom": {
+      "title": "Planes Personalizados",
+      "desc": "Emparejamos rutas y aerolíneas según el tamaño y necesidades de tu mascota"
+    },
+    "vip": {
+      "title": "Cuidado VIP para Mascotas",
+      "desc": "Asistencia prioritaria para mascotas en cabina, animales de servicio y carga"
+    }
+  },
+  "promo": {
+    "badge": "Tiempo Limitado",
+    "title": "25% de Descuento en Vuelos Pet-Friendly",
+    "subtitle": "+ Consulta gratuita de viaje con mascotas",
+    "features": [
+      "Confirmación instantánea por teléfono",
+      "Soporte de viaje con mascotas 24/7",
+      "Sin cargos ocultos",
+      "Asistencia flexible para cambios"
+    ],
+    "useCode": "Usa el código",
+    "callSave": "Llama y ahorra",
+    "discount": "25% DTO"
+  },
+  "about": {
+    "badge": "Nuestra Historia",
+    "title": "Hacemos simple el viaje con mascotas",
+    "p1": "En MMT Ventures, creemos que tus mascotas son familia — y la familia debe viajar junta. Nos especializamos en encontrar vuelos pet-friendly y guiarte por las políticas de aerolíneas.",
+    "p2": "Ya sea que te mudes, visites familia o planees una aventura, nuestro equipo combina experiencia en viajes con amor genuino por los animales.",
+    "learnMore": "Conoce más",
+    "contactUs": "Contáctanos"
+  },
+  "blog": {
+    "badge": "Guías de Viaje",
+    "title": "Inspiración para viajar con mascotas",
+    "subtitle": "Consejos expertos para volar con perros, gatos y más",
+    "readMore": "Leer guía",
+    "viewAll": "Ver todas las guías"
+  },
+  "searchPage": {
+    "title": "Resultados de Vuelos",
+    "subtitle": "Encontramos {count} opciones para tu viaje",
+    "noResults": "No se encontraron vuelos. Llámanos — podemos buscar más opciones.",
+    "loading": "Buscando vuelos pet-friendly...",
+    "perPerson": "por persona",
+    "bookPhone": "Reservar por Teléfono",
+    "petFriendly": "Pet-friendly",
+    "duration": "Duración",
+    "airline": "Aerolínea",
+    "depart": "Salida",
+    "arrive": "Llegada",
+    "stops": "Escalas",
+    "source": "Datos de {provider}",
+    "mockNotice": "Resultados de demostración — agrega una API gratuita para precios en vivo (ver README)."
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Listo para reservar? Nuestros especialistas en viajes con mascotas están aquí.",
+    "phone": "Teléfono",
+    "email": "Correo",
+    "address": "Dirección",
+    "hours": "Horario",
+    "hoursValue": "24/7 — Siempre disponibles para viajeros y sus mascotas",
+    "formTitle": "Envíanos un mensaje",
+    "name": "Tu nombre",
+    "emailField": "Tu correo",
+    "message": "Cuéntanos sobre tu viaje (ruta, fechas, tipo y tamaño de mascota)",
+    "send": "Enviar mensaje",
+    "sent": "¡Gracias! Te contactaremos pronto."
+  },
+  "aboutPage": {
+    "title": "Sobre MMT Ventures",
+    "mission": "Nuestra Misión",
+    "missionText": "MMT VENTURES, LLC es una agencia de viajes enfocada en mascotas, ayudando a familias a volar juntas. Nos asociamos con aerolíneas para ofrecer viajes seguros y asequibles.",
+    "values": "Nuestros Valores",
+    "v1": "Seguridad de mascotas primero — siempre",
+    "v2": "Precios transparentes sin sorpresas",
+    "v3": "Servicio personal de expertos en viajes"
+  },
+  "footer": {
+    "tagline": "Reservas de vuelos pet-friendly simplificadas. Busca en línea, reserva por teléfono con confianza.",
+    "explore": "Explorar",
+    "support": "Soporte",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos y Condiciones",
+    "refund": "Política de Reembolso",
+    "cancellation": "Política de Cancelación",
+    "disclaimer": "Descargo de Responsabilidad",
+    "copyright": "© {year} {name}. Todos los derechos reservados.",
+    "disclaimerText": "Los precios y políticas de mascotas están sujetos a términos de aerolíneas. MMT Ventures ofrece asistencia de reserva y no opera vuelos directamente."
+  },
+  "legal": {
+    "privacyTitle": "Política de Privacidad",
+    "termsTitle": "Términos y Condiciones",
+    "refundTitle": "Política de Reembolso",
+    "cancellationTitle": "Política de Cancelación",
+    "disclaimerTitle": "Descargo de Responsabilidad"
+  },
+  "floatingCall": "Llamar para Reservar"
+}

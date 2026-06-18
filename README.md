@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MMT Ventures — Pet Travel Agency Website
 
-## Getting Started
+Bilingual (English / Spanish) flight search site for **MMT VENTURES, LLC** with **search + phone booking**.
 
-First, run the development server:
+- **Domain:** mmtventure.com
+- **Email:** marketing@mmtventure.com
+
+## Quick start
 
 ```bash
+cd mmtventure
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000/en](http://localhost:3000/en) or [http://localhost:3000/es](http://localhost:3000/es).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy to Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Push this folder to GitHub
+2. Import the repo at [vercel.com/new](https://vercel.com/new)
+3. Set root directory to `mmtventure`
+4. Add environment variables (see below)
+5. Deploy
+6. Point `mmtventure.com` DNS to Vercel
 
-## Learn More
+## Flight APIs (Amadeus alternatives)
 
-To learn more about Next.js, take a look at the following resources:
+The site works **without any API key** using demo results. Add one of these free options for live prices:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Option 1: Kiwi.com Tequila (recommended)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Register at [tequila.kiwi.com](https://tequila.kiwi.com/)
+2. Create an app and copy your API key
+3. Add to Vercel / `.env.local`:
 
-## Deploy on Vercel
+```
+KIWI_API_KEY=your_key_here
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Option 2: Travelpayouts (affiliate)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Register at [travelpayouts.com](https://www.travelpayouts.com/)
+2. Get your API token from the dashboard
+3. Add:
+
+```
+TRAVELPAYOUTS_TOKEN=your_token_here
+```
+
+### Provider priority
+
+1. Kiwi (if `KIWI_API_KEY` is set)
+2. Travelpayouts (if `TRAVELPAYOUTS_TOKEN` is set)
+3. Demo/mock data (always works)
+
+## Configuration
+
+Edit `src/lib/site-config.ts` for:
+
+- Phone number (update `phone` and `phoneTel`)
+- Address, email, promo code
+
+## Brand colors (pet travel)
+
+| Color | Hex | Use |
+|-------|-----|-----|
+| Forest green | `#2D6A4F` | Primary / logo |
+| Sage | `#40916C` | Secondary |
+| Mint | `#95D5B2` | Accents |
+| Coral | `#F4A261` | CTAs |
+| Cream | `#F8FAF5` | Background |
+
+## Pages
+
+- `/en` `/es` — Home with flight search
+- `/en/search` — Results + **Book by Phone**
+- `/en/about` `/en/contact` `/en/blog`
+- Legal: privacy, terms, refund, cancellation, disclaimer
